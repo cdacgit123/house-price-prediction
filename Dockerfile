@@ -2,5 +2,5 @@ FROM python:3.11-slim
 WORKDIR /app
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
-COPY model.pkl predict.py ./
+COPY model.pkl predict.py new_houses.csv ./
 CMD ["python", "predict.py"]
