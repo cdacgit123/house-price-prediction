@@ -6,7 +6,7 @@ with open('model.pkl', 'rb') as f:
     model = pickle.load(f)
 
 # 2. Load new house data pushed to GitHub
-new_data = pd.read_csv('/app/data/new_houses.csv')
+new_data = pd.read_csv('new_houses.csv')
 
 # 3. Predict directly (OneHotEncoder runs automatically)
 new_data['predicted_price'] = model.predict(new_data).round(2)
