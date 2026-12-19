@@ -1,0 +1,1 @@
+sh 'docker run --rm -v "$WORKSPACE":/app/data house-price-model'
